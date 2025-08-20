@@ -31,8 +31,8 @@ This project is a RESTful API for a simple bookstore management system, built wi
 
 1.  **Clone the repository:**
     ```bash
-    git clone <repository-url>
-    cd BookstoreApplication
+    git clone https://github.com/LoneWolf728/Bookstore_API.git
+    cd Bookstore_API
     ```
 
 2.  **Build the project using Maven:**
